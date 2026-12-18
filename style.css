@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+}
+
+.div1a {
+    color: white;
+    background-color: rgb(57, 57, 234);
+    padding-top: 30px;
+    padding-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+.div2a {
+    display: flex;
+    gap: 20px;
+}
+
+.h1a {
+    color: rgb(57, 57, 234);
+    text-align: center;
+    margin-top: 40px;
+}
+
+.p1a {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.div3a {
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+.div4a {
+    margin-top: 30px;
+}
+
+.for1a {
+    margin-top: 50px;
+    margin-left: 30px;
+       
+}
+
+.for2a {
+    margin-left: 30px;
+    margin-top: 50px;
+}
+
+.text1a {
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.for3a {
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+.but1a {
+    margin-left: 400px;
+    padding-left: 200px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 200px;
+    margin-top: 50px;
+    text-align: center;
+    background-color: orange;
+    color: white;
+}
